@@ -23,7 +23,7 @@ body {
   min-height: 100vh;
   letter-spacing: 2px;
   text-align: center;
-  font-family: "Roffelia", cursive;
+  font-family: "Cat Cafe", cursive;
   font-size: 20px;
   background-color: white;
 }
@@ -53,6 +53,22 @@ p {
 @font-face {
   font-family: "BLKCHCRY";
   src: url("fonts/BLKCHCRY.TTF") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fluffy Cat";
+  src: url("fonts/Fluffy Cat.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cat Cafe";
+  src: url("fonts/CatCafe.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -96,6 +112,7 @@ p {
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
+  backdrop-filter: blur(5px);
 }
 
 /*-Audio Styles-*/
@@ -302,7 +319,7 @@ input[type="range"] {
 }
 
 .kinsyumes {
-  font-family: "BLKCHCRY", sans-serif;
+  font-family: "Fluffy Cat", sans-serif;
   font-size: 22px;
   font-weight: bold;
 }
@@ -323,6 +340,6 @@ input[type="range"] {
   left: center;
   width: 100%;
   height: auto;
-  background-color: rgba(125, 125, 125, 0.3);
+  background-color: rgba(209, 209, 209, 0.411);
   border-radius: 10px;
 }
